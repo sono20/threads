@@ -6,8 +6,8 @@ import java.util.Random;
 
 class MultiThreadedOrderProcessor {
 
-    private static final int NUM_WORKERS = 5;
-    private static final int NUM_ORDERS = 20;
+    private static int NUM_WORKERS = 5;
+    private static int NUM_ORDERS = 20;
     public static final AtomicInteger processedOrders = new AtomicInteger(0);
     public static final AtomicInteger failedOrders = new AtomicInteger(0);
 
