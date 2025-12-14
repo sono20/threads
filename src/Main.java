@@ -12,7 +12,6 @@ class MultiThreadedOrderProcessor {
     public static final AtomicInteger failedOrders = new AtomicInteger(0);
 
     public static void main(String[] args) {
-        System.out.println("=== System Przetwarzania Zamówień ===\n");
 
         ExecutorService executor = Executors.newFixedThreadPool(NUM_WORKERS);
         BlockingQueue<Order> orderQueue = new LinkedBlockingQueue<>();
